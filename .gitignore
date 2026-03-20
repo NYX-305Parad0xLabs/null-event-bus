@@ -1,0 +1,45 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+.venv/
+env/
+venv/
+pip-wheel-metadata/
+.python-version
+
+# SQLite artifacts and data
+data/
+*.sqlite
+*.db
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+
+# Editors and OS files
+.vscode/
+.idea/
+*.sublime*
+.DS_Store
+Thumbs.db
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.ruff_cache/
+.mypy_cache/
+__pycache__
+
+# Secrets and env
+.env
+.env.*

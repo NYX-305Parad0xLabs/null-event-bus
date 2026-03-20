@@ -1,0 +1,32 @@
+[project]
+name = "null-event-bus"
+version = "0.1.0"
+description = "Local-first event contract and message envelope layer for Parad0x components."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[[project.authors]]
+name = "Parad0x Labs"
+email = "hello@paradox.example"
+
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.24.0",
+    "pydantic>=2.7.0",
+    "sqlite-utils>=3.32",
+    "python-dotenv>=1.0",
+    "pytest>=7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.0",
+    "mypy>=1.9",
+]
+
+[build-system]
+requires = ["hatchling>=1.26.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["event_bus"]
